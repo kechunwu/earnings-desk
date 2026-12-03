@@ -9731,10 +9731,7 @@
     "filing_form": "10-Q",
     "filing_accn": "0000796343-18-000134",
     "filing_date": "2018-06-27",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634318000134/adbe10qq218.htm",
-    "earnings_8k_accn": "0000796343-18-000123",
-    "earnings_8k_date": "2018-06-14",
-    "earnings_8k_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634318000123/0000796343-18-000123-index.htm"
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634318000134/adbe10qq218.htm"
    },
    "metrics": {
     "revenue": {
