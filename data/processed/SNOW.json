@@ -3332,12 +3332,7 @@
    "fiscal_quarter": 4,
    "fiscal_label": "FY2023 Q4",
    "calendar_label": "CY2022 Q4",
-   "sources": {
-    "filing_form": "10-K",
-    "filing_accn": "0001640147-23-000030",
-    "filing_date": "2023-03-29",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014723000030/snow-20230131.htm"
-   },
+   "sources": {},
    "metrics": {
     "revenue": {
      "value": 589012000.0,
