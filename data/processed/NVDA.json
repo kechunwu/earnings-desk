@@ -14228,8 +14228,8 @@
      "end": "2025-01-26",
      "start": null,
      "concept": "ContractWithCustomerLiability",
-     "accn": "0001045810-26-000075",
-     "filed": "2026-08-26",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
      "form": "10-Q",
      "derived": false,
      "derivation": null,
@@ -14746,8 +14746,8 @@
      "end": "2025-10-26",
      "start": "2025-07-28",
      "concept": "Revenues",
-     "accn": "0001045810-25-000230",
-     "filed": "2025-11-19",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
      "form": "10-Q",
      "derived": false,
      "derivation": null,
@@ -14761,8 +14761,8 @@
      "end": "2025-10-26",
      "start": "2025-07-28",
      "concept": "GrossProfit",
-     "accn": "0001045810-25-000230",
-     "filed": "2025-11-19",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
      "form": "10-Q",
      "derived": false,
      "derivation": null,
@@ -14776,8 +14776,8 @@
      "end": "2025-10-26",
      "start": "2025-07-28",
      "concept": "OperatingIncomeLoss",
-     "accn": "0001045810-25-000230",
-     "filed": "2025-11-19",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
      "form": "10-Q",
      "derived": false,
      "derivation": null,
@@ -14791,8 +14791,8 @@
      "end": "2025-10-26",
      "start": "2025-07-28",
      "concept": "NetIncomeLoss",
-     "accn": "0001045810-25-000230",
-     "filed": "2025-11-19",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
      "form": "10-Q",
      "derived": false,
      "derivation": null,
@@ -14806,8 +14806,8 @@
      "end": "2025-10-26",
      "start": "2025-07-28",
      "concept": "EarningsPerShareDiluted",
-     "accn": "0001045810-25-000230",
-     "filed": "2025-11-19",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
      "form": "10-Q",
      "derived": false,
      "derivation": null,
@@ -14821,8 +14821,8 @@
      "end": "2025-10-26",
      "start": "2025-07-28",
      "concept": "NetCashProvidedByUsedInOperatingActivities",
-     "accn": "0001045810-25-000230",
-     "filed": "2025-11-19",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
      "form": "10-Q",
      "derived": true,
      "derivation": "9M YTD \u2212 6M YTD",
@@ -14834,7 +14834,7 @@
        "start": "2025-01-27",
        "end": "2025-10-26",
        "value": 66530000000.0,
-       "accn": "0001045810-25-000230",
+       "accn": "0001045810-26-000101",
        "sign": "+"
       },
       {
@@ -14851,8 +14851,8 @@
      "end": "2025-10-26",
      "start": "2025-07-28",
      "concept": "PaymentsToAcquireProductiveAssets",
-     "accn": "0001045810-25-000230",
-     "filed": "2025-11-19",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
      "form": "10-Q",
      "derived": true,
      "derivation": "9M YTD \u2212 6M YTD",
@@ -14864,7 +14864,7 @@
        "start": "2025-01-27",
        "end": "2025-10-26",
        "value": 4758000000.0,
-       "accn": "0001045810-25-000230",
+       "accn": "0001045810-26-000101",
        "sign": "+"
       },
       {
@@ -14881,8 +14881,8 @@
      "end": "2025-10-26",
      "start": "2025-07-28",
      "concept": "(derived)",
-     "accn": "0001045810-25-000230",
-     "filed": "2025-11-19",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
      "form": "10-Q",
      "derived": true,
      "derivation": "operating cash flow \u2212 capex",
@@ -14893,13 +14893,13 @@
       {
        "concept": "NetCashProvidedByUsedInOperatingActivities",
        "value": 23751000000.0,
-       "accn": "0001045810-25-000230",
+       "accn": "0001045810-26-000101",
        "sign": "+"
       },
       {
        "concept": "PaymentsToAcquireProductiveAssets",
        "value": 1636000000.0,
-       "accn": "0001045810-25-000230",
+       "accn": "0001045810-26-000101",
        "sign": "-"
       }
      ]
@@ -14909,8 +14909,8 @@
      "end": "2025-10-26",
      "start": "2025-07-28",
      "concept": "ResearchAndDevelopmentExpense",
-     "accn": "0001045810-25-000230",
-     "filed": "2025-11-19",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
      "form": "10-Q",
      "derived": false,
      "derivation": null,
@@ -14924,8 +14924,8 @@
      "end": "2025-10-26",
      "start": "2025-07-28",
      "concept": "ShareBasedCompensation",
-     "accn": "0001045810-25-000230",
-     "filed": "2025-11-19",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
      "form": "10-Q",
      "derived": true,
      "derivation": "9M YTD \u2212 6M YTD",
@@ -14937,7 +14937,7 @@
        "start": "2025-01-27",
        "end": "2025-10-26",
        "value": 4753000000.0,
-       "accn": "0001045810-25-000230",
+       "accn": "0001045810-26-000101",
        "sign": "+"
       },
       {
@@ -14954,8 +14954,8 @@
      "end": "2025-10-26",
      "start": null,
      "concept": "ContractWithCustomerLiability",
-     "accn": "0001045810-25-000230",
-     "filed": "2025-11-19",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
      "form": "10-Q",
      "derived": false,
      "derivation": null,
@@ -15023,7 +15023,7 @@
        "start": "2025-01-27",
        "end": "2025-10-26",
        "value": 147811000000.0,
-       "accn": "0001045810-25-000230",
+       "accn": "0001045810-26-000101",
        "sign": "-"
       }
      ]
@@ -15053,7 +15053,7 @@
        "start": "2025-01-27",
        "end": "2025-10-26",
        "value": 102370000000.0,
-       "accn": "0001045810-25-000230",
+       "accn": "0001045810-26-000101",
        "sign": "-"
       }
      ]
@@ -15083,7 +15083,7 @@
        "start": "2025-01-27",
        "end": "2025-10-26",
        "value": 86088000000.0,
-       "accn": "0001045810-25-000230",
+       "accn": "0001045810-26-000101",
        "sign": "-"
       }
      ]
@@ -15113,7 +15113,7 @@
        "start": "2025-01-27",
        "end": "2025-10-26",
        "value": 77107000000.0,
-       "accn": "0001045810-25-000230",
+       "accn": "0001045810-26-000101",
        "sign": "-"
       }
      ]
@@ -15143,7 +15143,7 @@
        "start": "2025-01-27",
        "end": "2025-10-26",
        "value": 66530000000.0,
-       "accn": "0001045810-25-000230",
+       "accn": "0001045810-26-000101",
        "sign": "-"
       }
      ]
@@ -15173,7 +15173,7 @@
        "start": "2025-01-27",
        "end": "2025-10-26",
        "value": 4758000000.0,
-       "accn": "0001045810-25-000230",
+       "accn": "0001045810-26-000101",
        "sign": "-"
       }
      ]
@@ -15231,7 +15231,7 @@
        "start": "2025-01-27",
        "end": "2025-10-26",
        "value": 12985000000.0,
-       "accn": "0001045810-25-000230",
+       "accn": "0001045810-26-000101",
        "sign": "-"
       }
      ]
@@ -15261,7 +15261,7 @@
        "start": "2025-01-27",
        "end": "2025-10-26",
        "value": 4753000000.0,
-       "accn": "0001045810-25-000230",
+       "accn": "0001045810-26-000101",
        "sign": "-"
       }
      ]
@@ -15271,8 +15271,8 @@
      "end": "2026-01-25",
      "start": null,
      "concept": "ContractWithCustomerLiability",
-     "accn": "0001045810-26-000075",
-     "filed": "2026-08-26",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
      "form": "10-Q",
      "derived": false,
      "derivation": null,
@@ -15761,6 +15761,263 @@
      "derived": false,
      "derivation": null,
      "original_value": 3200000000.0,
+     "restated": false,
+     "partial": false,
+     "components": []
+    }
+   }
+  },
+  {
+   "period_end": "2026-10-25",
+   "period_start": "2026-07-27",
+   "fiscal_year": 2027,
+   "fiscal_quarter": 3,
+   "fiscal_label": "FY2027 Q3",
+   "calendar_label": "CY2026 Q3",
+   "sources": {
+    "filing_form": "10-Q",
+    "filing_accn": "0001045810-26-000101",
+    "filing_date": "2026-12-09",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "earnings_8k_accn": "0001045810-26-000088",
+    "earnings_8k_date": "2026-11-17",
+    "earnings_8k_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/0001045810-26-000088-index.htm"
+   },
+   "metrics": {
+    "revenue": {
+     "value": 115844000000.0,
+     "end": "2026-10-25",
+     "start": "2026-07-27",
+     "concept": "Revenues",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
+     "form": "10-Q",
+     "derived": false,
+     "derivation": null,
+     "original_value": 115844000000.0,
+     "restated": false,
+     "partial": false,
+     "components": []
+    },
+    "gross_profit": {
+     "value": 86676000000.0,
+     "end": "2026-10-25",
+     "start": "2026-07-27",
+     "concept": "GrossProfit",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
+     "form": "10-Q",
+     "derived": false,
+     "derivation": null,
+     "original_value": 86676000000.0,
+     "restated": false,
+     "partial": false,
+     "components": []
+    },
+    "operating_income": {
+     "value": 77520000000.0,
+     "end": "2026-10-25",
+     "start": "2026-07-27",
+     "concept": "OperatingIncomeLoss",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
+     "form": "10-Q",
+     "derived": false,
+     "derivation": null,
+     "original_value": 77520000000.0,
+     "restated": false,
+     "partial": false,
+     "components": []
+    },
+    "net_income": {
+     "value": 65287000000.0,
+     "end": "2026-10-25",
+     "start": "2026-07-27",
+     "concept": "NetIncomeLoss",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
+     "form": "10-Q",
+     "derived": false,
+     "derivation": null,
+     "original_value": 65287000000.0,
+     "restated": false,
+     "partial": false,
+     "components": []
+    },
+    "eps_diluted": {
+     "value": 2.7,
+     "end": "2026-10-25",
+     "start": "2026-07-27",
+     "concept": "EarningsPerShareDiluted",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
+     "form": "10-Q",
+     "derived": false,
+     "derivation": null,
+     "original_value": 2.7,
+     "restated": false,
+     "partial": false,
+     "components": []
+    },
+    "operating_cash_flow": {
+     "value": 48254000000.0,
+     "end": "2026-10-25",
+     "start": "2026-07-27",
+     "concept": "NetCashProvidedByUsedInOperatingActivities",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
+     "form": "10-Q",
+     "derived": true,
+     "derivation": "9M YTD \u2212 6M YTD",
+     "original_value": 48254000000.0,
+     "restated": false,
+     "partial": false,
+     "components": [
+      {
+       "start": "2026-01-26",
+       "end": "2026-10-25",
+       "value": 122675000000.0,
+       "accn": "0001045810-26-000101",
+       "sign": "+"
+      },
+      {
+       "start": "2026-01-26",
+       "end": "2026-07-26",
+       "value": 74421000000.0,
+       "accn": "0001045810-26-000075",
+       "sign": "-"
+      }
+     ]
+    },
+    "capex": {
+     "value": 4422000000.0,
+     "end": "2026-10-25",
+     "start": "2026-07-27",
+     "concept": "PaymentsToAcquireProductiveAssets",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
+     "form": "10-Q",
+     "derived": true,
+     "derivation": "9M YTD \u2212 6M YTD",
+     "original_value": 4422000000.0,
+     "restated": false,
+     "partial": false,
+     "components": [
+      {
+       "start": "2026-01-26",
+       "end": "2026-10-25",
+       "value": 8856000000.0,
+       "accn": "0001045810-26-000101",
+       "sign": "+"
+      },
+      {
+       "start": "2026-01-26",
+       "end": "2026-07-26",
+       "value": 4434000000.0,
+       "accn": "0001045810-26-000075",
+       "sign": "-"
+      }
+     ]
+    },
+    "free_cash_flow": {
+     "value": 43832000000.0,
+     "end": "2026-10-25",
+     "start": "2026-07-27",
+     "concept": "(derived)",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
+     "form": "10-Q",
+     "derived": true,
+     "derivation": "operating cash flow \u2212 capex",
+     "original_value": null,
+     "restated": false,
+     "partial": false,
+     "components": [
+      {
+       "concept": "NetCashProvidedByUsedInOperatingActivities",
+       "value": 48254000000.0,
+       "accn": "0001045810-26-000101",
+       "sign": "+"
+      },
+      {
+       "concept": "PaymentsToAcquireProductiveAssets",
+       "value": 4422000000.0,
+       "accn": "0001045810-26-000101",
+       "sign": "-"
+      }
+     ]
+    },
+    "rnd": {
+     "value": 7454000000.0,
+     "end": "2026-10-25",
+     "start": "2026-07-27",
+     "concept": "ResearchAndDevelopmentExpense",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
+     "form": "10-Q",
+     "derived": false,
+     "derivation": null,
+     "original_value": 7454000000.0,
+     "restated": false,
+     "partial": false,
+     "components": []
+    },
+    "sbc": {
+     "value": 2088000000.0,
+     "end": "2026-10-25",
+     "start": "2026-07-27",
+     "concept": "ShareBasedCompensation",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
+     "form": "10-Q",
+     "derived": true,
+     "derivation": "9M YTD \u2212 6M YTD",
+     "original_value": 2088000000.0,
+     "restated": false,
+     "partial": false,
+     "components": [
+      {
+       "start": "2026-01-26",
+       "end": "2026-10-25",
+       "value": 6042000000.0,
+       "accn": "0001045810-26-000101",
+       "sign": "+"
+      },
+      {
+       "start": "2026-01-26",
+       "end": "2026-07-26",
+       "value": 3954000000.0,
+       "accn": "0001045810-26-000075",
+       "sign": "-"
+      }
+     ]
+    },
+    "deferred_revenue": {
+     "value": 4912000000.0,
+     "end": "2026-10-25",
+     "start": null,
+     "concept": "ContractWithCustomerLiability",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
+     "form": "10-Q",
+     "derived": false,
+     "derivation": null,
+     "original_value": 4912000000.0,
+     "restated": false,
+     "partial": false,
+     "components": []
+    },
+    "rpo": {
+     "value": 3900000000.0,
+     "end": "2026-10-25",
+     "start": null,
+     "concept": "RevenueRemainingPerformanceObligation",
+     "accn": "0001045810-26-000101",
+     "filed": "2026-12-09",
+     "form": "10-Q",
+     "derived": false,
+     "derivation": null,
+     "original_value": 3900000000.0,
      "restated": false,
      "partial": false,
      "components": []
