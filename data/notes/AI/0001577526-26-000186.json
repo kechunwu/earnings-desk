@@ -1,0 +1,1222 @@
+{
+ "ticker": "AI",
+ "name": "C3.ai, Inc.",
+ "fiscal_label": "FY2027 Q2",
+ "calendar_label": "CY2026 Q3",
+ "period_end": "2026-10-31",
+ "source": {
+  "earnings_8k_accn": "0001577526-26-000186",
+  "earnings_8k_date": "2026-12-02",
+  "filing_index": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/0001577526-26-000186-index.htm",
+  "periodic_filing": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000200/ai-20261031.htm",
+  "exhibit_url": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/ex991-fy27xq2earnings.htm"
+ },
+ "generated_at": "2026-12-11T11:46:59+00:00",
+ "models": {
+  "extraction": "claude-haiku-5-5",
+  "note": "claude-sonnet-5-5"
+ },
+ "usage": [
+  {
+   "model": "claude-haiku-5-5",
+   "input_tokens": 10055,
+   "output_tokens": 90
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "input_tokens": 9881,
+   "output_tokens": 1906
+  }
+ ],
+ "prompt_version": 2,
+ "paragraphs_sent": [
+  "P3",
+  "P4",
+  "P6",
+  "P7",
+  "P8",
+  "P9",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20",
+  "P23",
+  "P24",
+  "P25",
+  "P38",
+  "P50",
+  "P62",
+  "P63",
+  "P71"
+ ],
+ "sections": [
+  {
+   "title": "What happened",
+   "claims": [
+    {
+     "text": "C3.ai reported fiscal Q2 2027 revenue of $53.2 million.",
+     "claim_type": "numeric",
+     "metric": "revenue",
+     "period": "FY2027 Q2",
+     "value": "53.2",
+     "unit": "usd_millions",
+     "source": {
+      "type": "xbrl",
+      "ref": "RevenueFromContractWithCustomerExcludingAssessedTax"
+     },
+     "verification": {
+      "status": "verified",
+      "reason": "",
+      "actual": 53245000.0,
+      "actual_unit": "usd",
+      "method": "xbrl",
+      "evidence": {
+       "inputs": [
+        {
+         "period": "FY2027 Q2",
+         "period_end": "2026-10-31",
+         "metric": "revenue",
+         "value": 53245000.0,
+         "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+         "accn": "0001577526-26-000200",
+         "derived": false,
+         "derivation": null
+        }
+       ]
+      }
+     }
+    },
+    {
+     "text": "GAAP gross profit was $14.6 million.",
+     "claim_type": "numeric",
+     "metric": "gross_profit",
+     "period": "FY2027 Q2",
+     "value": "14.6",
+     "unit": "usd_millions",
+     "source": {
+      "type": "xbrl",
+      "ref": "GrossProfit"
+     },
+     "verification": {
+      "status": "verified",
+      "reason": "",
+      "actual": 14590000.0,
+      "actual_unit": "usd",
+      "method": "xbrl",
+      "evidence": {
+       "inputs": [
+        {
+         "period": "FY2027 Q2",
+         "period_end": "2026-10-31",
+         "metric": "gross_profit",
+         "value": 14590000.0,
+         "concept": "GrossProfit",
+         "accn": "0001577526-26-000200",
+         "derived": false,
+         "derivation": null
+        }
+       ]
+      }
+     }
+    },
+    {
+     "text": "GAAP diluted loss per share was $0.52.",
+     "claim_type": "numeric",
+     "metric": "eps_diluted",
+     "period": "FY2027 Q2",
+     "value": "0.52",
+     "unit": "usd_per_share",
+     "source": {
+      "type": "xbrl",
+      "ref": "EarningsPerShareDiluted"
+     },
+     "verification": {
+      "status": "verified",
+      "reason": "",
+      "actual": -0.52,
+      "actual_unit": "usd_per_share",
+      "method": "xbrl",
+      "evidence": {
+       "inputs": [
+        {
+         "period": "FY2027 Q2",
+         "period_end": "2026-10-31",
+         "metric": "eps_diluted",
+         "value": -0.52,
+         "concept": "EarningsPerShareDiluted",
+         "accn": "0001577526-26-000200",
+         "derived": false,
+         "derivation": null
+        }
+       ]
+      }
+     }
+    },
+    {
+     "text": "Non-GAAP loss from operations was $32.7 million.",
+     "claim_type": "numeric",
+     "metric": "other",
+     "period": "FY2027 Q2",
+     "value": "32.7",
+     "unit": "usd_millions",
+     "source": {
+      "type": "press_release",
+      "ref": "P62"
+     },
+     "verification": {
+      "status": "verified",
+      "reason": "",
+      "actual": null,
+      "method": "press_release_text",
+      "evidence": {
+       "paragraph": "P62"
+      }
+     }
+    },
+    {
+     "text": "Free cash flow was an outflow of $24.0 million.",
+     "claim_type": "numeric",
+     "metric": "free_cash_flow",
+     "period": "FY2027 Q2",
+     "value": "24.0",
+     "unit": "usd_millions",
+     "source": {
+      "type": "xbrl",
+      "ref": "(derived)"
+     },
+     "verification": {
+      "status": "verified",
+      "reason": "",
+      "actual": -23958000.0,
+      "actual_unit": "usd",
+      "method": "xbrl",
+      "evidence": {
+       "inputs": [
+        {
+         "period": "FY2027 Q2",
+         "period_end": "2026-10-31",
+         "metric": "free_cash_flow",
+         "value": -23958000.0,
+         "concept": "(derived)",
+         "accn": "0001577526-26-000200",
+         "derived": true,
+         "derivation": "operating cash flow \u2212 capex"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "What changed vs last quarter / last year",
+   "claims": [
+    {
+     "text": "Revenue was down 29.1% year over year.",
+     "claim_type": "numeric",
+     "metric": "revenue_yoy",
+     "period": "FY2027 Q2",
+     "value": "29.1",
+     "unit": "percent",
+     "source": {
+      "type": "xbrl",
+      "ref": "RevenueFromContractWithCustomerExcludingAssessedTax"
+     },
+     "verification": {
+      "status": "verified",
+      "reason": "",
+      "actual": -29.145541405511864,
+      "actual_unit": "percent",
+      "method": "xbrl",
+      "evidence": {
+       "inputs": [
+        {
+         "period": "FY2027 Q2",
+         "period_end": "2026-10-31",
+         "metric": "revenue",
+         "value": 53245000.0,
+         "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+         "accn": "0001577526-26-000200",
+         "derived": false,
+         "derivation": null
+        },
+        {
+         "period": "FY2026 Q2",
+         "period_end": "2025-10-31",
+         "metric": "revenue",
+         "value": 75147000.0,
+         "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+         "accn": "0001577526-26-000200",
+         "derived": false,
+         "derivation": null
+        }
+       ],
+       "formula": "(FY2027 Q2 / FY2026 Q2 \u2212 1) \u00d7 100"
+      }
+     }
+    },
+    {
+     "text": "Revenue was up 1.7% sequentially.",
+     "claim_type": "numeric",
+     "metric": "revenue_qoq",
+     "period": "FY2027 Q2",
+     "value": "1.7",
+     "unit": "percent",
+     "source": {
+      "type": "xbrl",
+      "ref": "RevenueFromContractWithCustomerExcludingAssessedTax"
+     },
+     "verification": {
+      "status": "verified",
+      "reason": "",
+      "actual": 1.6610978520286395,
+      "actual_unit": "percent",
+      "method": "xbrl",
+      "evidence": {
+       "inputs": [
+        {
+         "period": "FY2027 Q2",
+         "period_end": "2026-10-31",
+         "metric": "revenue",
+         "value": 53245000.0,
+         "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+         "accn": "0001577526-26-000200",
+         "derived": false,
+         "derivation": null
+        },
+        {
+         "period": "FY2027 Q1",
+         "period_end": "2026-07-31",
+         "metric": "revenue",
+         "value": 52375000.0,
+         "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+         "accn": "0001577526-26-000126",
+         "derived": false,
+         "derivation": null
+        }
+       ],
+       "formula": "(FY2027 Q2 / FY2027 Q1 \u2212 1) \u00d7 100"
+      }
+     }
+    },
+    {
+     "text": "Gross profit declined 52.0% year over year.",
+     "claim_type": "numeric",
+     "metric": "gross_profit_yoy",
+     "period": "FY2027 Q2",
+     "value": "52.0",
+     "unit": "percent",
+     "source": {
+      "type": "xbrl",
+      "ref": "GrossProfit"
+     },
+     "verification": {
+      "status": "verified",
+      "reason": "",
+      "actual": -51.97498354180382,
+      "actual_unit": "percent",
+      "method": "xbrl",
+      "evidence": {
+       "inputs": [
+        {
+         "period": "FY2027 Q2",
+         "period_end": "2026-10-31",
+         "metric": "gross_profit",
+         "value": 14590000.0,
+         "concept": "GrossProfit",
+         "accn": "0001577526-26-000200",
+         "derived": false,
+         "derivation": null
+        },
+        {
+         "period": "FY2026 Q2",
+         "period_end": "2025-10-31",
+         "metric": "gross_profit",
+         "value": 30380000.0,
+         "concept": "GrossProfit",
+         "accn": "0001577526-26-000200",
+         "derived": false,
+         "derivation": null
+        }
+       ],
+       "formula": "(FY2027 Q2 / FY2026 Q2 \u2212 1) \u00d7 100"
+      }
+     }
+    },
+    {
+     "text": "Sales and marketing expense fell 44.2% year over year.",
+     "claim_type": "numeric",
+     "metric": "sm_yoy",
+     "period": "FY2027 Q2",
+     "value": "44.2",
+     "unit": "percent",
+     "source": {
+      "type": "xbrl",
+      "ref": "SellingAndMarketingExpense"
+     },
+     "verification": {
+      "status": "verified",
+      "reason": "",
+      "actual": -44.222363165743864,
+      "actual_unit": "percent",
+      "method": "xbrl",
+      "evidence": {
+       "inputs": [
+        {
+         "period": "FY2027 Q2",
+         "period_end": "2026-10-31",
+         "metric": "sm",
+         "value": 32539000.0,
+         "concept": "SellingAndMarketingExpense",
+         "accn": "0001577526-26-000200",
+         "derived": false,
+         "derivation": null
+        },
+        {
+         "period": "FY2026 Q2",
+         "period_end": "2025-10-31",
+         "metric": "sm",
+         "value": 58337000.0,
+         "concept": "SellingAndMarketingExpense",
+         "accn": "0001577526-26-000200",
+         "derived": false,
+         "derivation": null
+        }
+       ],
+       "formula": "(FY2027 Q2 / FY2026 Q2 \u2212 1) \u00d7 100"
+      }
+     }
+    },
+    {
+     "text": "Remaining performance obligations were down 18.9% year over year.",
+     "claim_type": "numeric",
+     "metric": "rpo_yoy",
+     "period": "FY2027 Q2",
+     "value": "18.9",
+     "unit": "percent",
+     "source": {
+      "type": "xbrl",
+      "ref": "RevenueRemainingPerformanceObligation"
+     },
+     "verification": {
+      "status": "verified",
+      "reason": "",
+      "actual": -18.9247311827957,
+      "actual_unit": "percent",
+      "method": "xbrl",
+      "evidence": {
+       "inputs": [
+        {
+         "period": "FY2027 Q2",
+         "period_end": "2026-10-31",
+         "metric": "rpo",
+         "value": 188500000.0,
+         "concept": "RevenueRemainingPerformanceObligation",
+         "accn": "0001577526-26-000200",
+         "derived": false,
+         "derivation": null
+        },
+        {
+         "period": "FY2026 Q2",
+         "period_end": "2025-10-31",
+         "metric": "rpo",
+         "value": 232500000.0,
+         "concept": "RevenueRemainingPerformanceObligation",
+         "accn": "0001577526-25-000055",
+         "derived": false,
+         "derivation": null
+        }
+       ],
+       "formula": "(FY2027 Q2 / FY2026 Q2 \u2212 1) \u00d7 100"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "Management's explanation and guidance",
+   "claims": [
+    {
+     "text": "The CEO said the restructuring is finished and revenue met guidance.",
+     "claim_type": "quote",
+     "metric": "",
+     "period": "",
+     "value": "we delivered revenue within guidance, outperformed on non-GAAP operating loss, and completed our restructuring",
+     "unit": "",
+     "source": {
+      "type": "press_release",
+      "ref": "P6"
+     },
+     "verification": {
+      "status": "mismatch",
+      "reason": "the sentence paraphrases instead of containing the quoted words",
+      "actual": null,
+      "method": "exact_substring"
+     }
+    },
+    {
+     "text": "Management says C3 Code is now the company's product, with the platform and applications no longer sold separately.",
+     "claim_type": "qualitative",
+     "metric": "",
+     "period": "",
+     "value": "",
+     "unit": "",
+     "source": {
+      "type": "press_release",
+      "ref": "P15"
+     },
+     "verification": {
+      "status": "sourced",
+      "reason": "",
+      "actual": null,
+      "evidence": {
+       "paragraph": "P15"
+      }
+     }
+    },
+    {
+     "text": "Management withdrew full-year fiscal 2027 guidance because of reduced near-term predictability from the new business model.",
+     "claim_type": "qualitative",
+     "metric": "",
+     "period": "",
+     "value": "",
+     "unit": "",
+     "source": {
+      "type": "press_release",
+      "ref": "P23"
+     },
+     "verification": {
+      "status": "sourced",
+      "reason": "",
+      "actual": null,
+      "evidence": {
+       "paragraph": "P23"
+      }
+     }
+    },
+    {
+     "text": "Q3 fiscal 2027 revenue guidance is a high end of $57.0 million.",
+     "claim_type": "numeric",
+     "metric": "other",
+     "period": "FY2027 Q3",
+     "value": "57.0",
+     "unit": "usd_millions",
+     "source": {
+      "type": "press_release",
+      "ref": "P24"
+     },
+     "verification": {
+      "status": "verified",
+      "reason": "",
+      "actual": null,
+      "method": "press_release_text",
+      "evidence": {
+       "paragraph": "P24"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "What to watch next quarter",
+   "claims": [
+    {
+     "text": "Watch whether consumption-based C3 Code pricing delivers shorter sales cycles and higher gross margins.",
+     "claim_type": "qualitative",
+     "metric": "",
+     "period": "",
+     "value": "",
+     "unit": "",
+     "source": {
+      "type": "press_release",
+      "ref": "P20"
+     },
+     "verification": {
+      "status": "sourced",
+      "reason": "",
+      "actual": null,
+      "evidence": {
+       "paragraph": "P20"
+      }
+     }
+    },
+    {
+     "text": "Watch the migration of existing customers to C3 Code pricing expected to be revenue neutral to C3 AI.",
+     "claim_type": "qualitative",
+     "metric": "",
+     "period": "",
+     "value": "",
+     "unit": "",
+     "source": {
+      "type": "press_release",
+      "ref": "P19"
+     },
+     "verification": {
+      "status": "sourced",
+      "reason": "",
+      "actual": null,
+      "evidence": {
+       "paragraph": "P19"
+      }
+     }
+    },
+    {
+     "text": "The company plans to give fourth quarter and full-year guidance with Q3 results.",
+     "claim_type": "qualitative",
+     "metric": "",
+     "period": "",
+     "value": "",
+     "unit": "",
+     "source": {
+      "type": "press_release",
+      "ref": "P23"
+     },
+     "verification": {
+      "status": "sourced",
+      "reason": "",
+      "actual": null,
+      "evidence": {
+       "paragraph": "P23"
+      }
+     }
+    },
+    {
+     "text": "Q3 non-GAAP operating loss guidance has a wide range, with the low end at a loss of $32.0 million.",
+     "claim_type": "numeric",
+     "metric": "other",
+     "period": "FY2027 Q3",
+     "value": "32.0",
+     "unit": "usd_millions",
+     "source": {
+      "type": "press_release",
+      "ref": "P24"
+     },
+     "verification": {
+      "status": "verified",
+      "reason": "",
+      "actual": null,
+      "method": "press_release_text",
+      "evidence": {
+       "paragraph": "P24"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "claims": 18,
+  "by_status": {
+   "verified": 12,
+   "mismatch": 1,
+   "sourced": 5
+  },
+  "numeric": 12,
+  "numeric_verified": 12,
+  "numeric_verified_pct": 1.0
+ },
+ "raw_model_output": {
+  "sections": [
+   {
+    "title": "What happened",
+    "claims": [
+     {
+      "text": "C3.ai reported fiscal Q2 2027 revenue of $53.2 million.",
+      "claim_type": "numeric",
+      "metric": "revenue",
+      "period": "FY2027 Q2",
+      "value": "53.2",
+      "unit": "usd_millions",
+      "source": {
+       "type": "xbrl",
+       "ref": "RevenueFromContractWithCustomerExcludingAssessedTax"
+      }
+     },
+     {
+      "text": "GAAP gross profit was $14.6 million.",
+      "claim_type": "numeric",
+      "metric": "gross_profit",
+      "period": "FY2027 Q2",
+      "value": "14.6",
+      "unit": "usd_millions",
+      "source": {
+       "type": "xbrl",
+       "ref": "GrossProfit"
+      }
+     },
+     {
+      "text": "GAAP diluted loss per share was $0.52.",
+      "claim_type": "numeric",
+      "metric": "eps_diluted",
+      "period": "FY2027 Q2",
+      "value": "0.52",
+      "unit": "usd_per_share",
+      "source": {
+       "type": "xbrl",
+       "ref": "EarningsPerShareDiluted"
+      }
+     },
+     {
+      "text": "Non-GAAP loss from operations was $32.7 million.",
+      "claim_type": "numeric",
+      "metric": "other",
+      "period": "FY2027 Q2",
+      "value": "32.7",
+      "unit": "usd_millions",
+      "source": {
+       "type": "press_release",
+       "ref": "P62"
+      }
+     },
+     {
+      "text": "Free cash flow was an outflow of $24.0 million.",
+      "claim_type": "numeric",
+      "metric": "free_cash_flow",
+      "period": "FY2027 Q2",
+      "value": "24.0",
+      "unit": "usd_millions",
+      "source": {
+       "type": "xbrl",
+       "ref": "(derived)"
+      }
+     }
+    ]
+   },
+   {
+    "title": "What changed vs last quarter / last year",
+    "claims": [
+     {
+      "text": "Revenue was down 29.1% year over year.",
+      "claim_type": "numeric",
+      "metric": "revenue_yoy",
+      "period": "FY2027 Q2",
+      "value": "29.1",
+      "unit": "percent",
+      "source": {
+       "type": "xbrl",
+       "ref": "RevenueFromContractWithCustomerExcludingAssessedTax"
+      }
+     },
+     {
+      "text": "Revenue was up 1.7% sequentially.",
+      "claim_type": "numeric",
+      "metric": "revenue_qoq",
+      "period": "FY2027 Q2",
+      "value": "1.7",
+      "unit": "percent",
+      "source": {
+       "type": "xbrl",
+       "ref": "RevenueFromContractWithCustomerExcludingAssessedTax"
+      }
+     },
+     {
+      "text": "Gross profit declined 52.0% year over year.",
+      "claim_type": "numeric",
+      "metric": "gross_profit_yoy",
+      "period": "FY2027 Q2",
+      "value": "52.0",
+      "unit": "percent",
+      "source": {
+       "type": "xbrl",
+       "ref": "GrossProfit"
+      }
+     },
+     {
+      "text": "Sales and marketing expense fell 44.2% year over year.",
+      "claim_type": "numeric",
+      "metric": "sm_yoy",
+      "period": "FY2027 Q2",
+      "value": "44.2",
+      "unit": "percent",
+      "source": {
+       "type": "xbrl",
+       "ref": "SellingAndMarketingExpense"
+      }
+     },
+     {
+      "text": "Remaining performance obligations were down 18.9% year over year.",
+      "claim_type": "numeric",
+      "metric": "rpo_yoy",
+      "period": "FY2027 Q2",
+      "value": "18.9",
+      "unit": "percent",
+      "source": {
+       "type": "xbrl",
+       "ref": "RevenueRemainingPerformanceObligation"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Management's explanation and guidance",
+    "claims": [
+     {
+      "text": "The CEO said the restructuring is finished and revenue met guidance.",
+      "claim_type": "quote",
+      "metric": "",
+      "period": "",
+      "value": "we delivered revenue within guidance, outperformed on non-GAAP operating loss, and completed our restructuring",
+      "unit": "",
+      "source": {
+       "type": "press_release",
+       "ref": "P6"
+      }
+     },
+     {
+      "text": "Management says C3 Code is now the company's product, with the platform and applications no longer sold separately.",
+      "claim_type": "qualitative",
+      "metric": "",
+      "period": "",
+      "value": "",
+      "unit": "",
+      "source": {
+       "type": "press_release",
+       "ref": "P15"
+      }
+     },
+     {
+      "text": "Management withdrew full-year fiscal 2027 guidance because of reduced near-term predictability from the new business model.",
+      "claim_type": "qualitative",
+      "metric": "",
+      "period": "",
+      "value": "",
+      "unit": "",
+      "source": {
+       "type": "press_release",
+       "ref": "P23"
+      }
+     },
+     {
+      "text": "Q3 fiscal 2027 revenue guidance is a high end of $57.0 million.",
+      "claim_type": "numeric",
+      "metric": "other",
+      "period": "FY2027 Q3",
+      "value": "57.0",
+      "unit": "usd_millions",
+      "source": {
+       "type": "press_release",
+       "ref": "P24"
+      }
+     }
+    ]
+   },
+   {
+    "title": "What to watch next quarter",
+    "claims": [
+     {
+      "text": "Watch whether consumption-based C3 Code pricing delivers shorter sales cycles and higher gross margins.",
+      "claim_type": "qualitative",
+      "metric": "",
+      "period": "",
+      "value": "",
+      "unit": "",
+      "source": {
+       "type": "press_release",
+       "ref": "P20"
+      }
+     },
+     {
+      "text": "Watch the migration of existing customers to C3 Code pricing expected to be revenue neutral to C3 AI.",
+      "claim_type": "qualitative",
+      "metric": "",
+      "period": "",
+      "value": "",
+      "unit": "",
+      "source": {
+       "type": "press_release",
+       "ref": "P19"
+      }
+     },
+     {
+      "text": "The company plans to give fourth quarter and full-year guidance with Q3 results.",
+      "claim_type": "qualitative",
+      "metric": "",
+      "period": "",
+      "value": "",
+      "unit": "",
+      "source": {
+       "type": "press_release",
+       "ref": "P23"
+      }
+     },
+     {
+      "text": "Q3 non-GAAP operating loss guidance has a wide range, with the low end at a loss of $32.0 million.",
+      "claim_type": "numeric",
+      "metric": "other",
+      "period": "FY2027 Q3",
+      "value": "32.0",
+      "unit": "usd_millions",
+      "source": {
+       "type": "press_release",
+       "ref": "P24"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "id": "P1",
+   "kind": "text",
+   "text": "EX-99.1 2 ex991-fy27xq2earnings.htm EX-99.1"
+  },
+  {
+   "id": "P2",
+   "kind": "text",
+   "text": "C3 AI Announces Fiscal Second Quarter 2027 Results"
+  },
+  {
+   "id": "P3",
+   "kind": "text",
+   "text": "Revenue of $53.2 million, within guidance"
+  },
+  {
+   "id": "P4",
+   "kind": "text",
+   "text": "C3 Code transformation complete"
+  },
+  {
+   "id": "P5",
+   "kind": "text",
+   "text": "REDWOOD CITY, Calif. - December 2, 2026 - C3.ai, Inc. (\"C3 AI,\" \"C3,\" or the \"Company\") (NYSE: AI), the Enterprise AI software company, today announced financial results for its fiscal second quarter ended October 31, 2026."
+  },
+  {
+   "id": "P6",
+   "kind": "text",
+   "text": "\"In the second quarter, we delivered revenue within guidance, outperformed on non-GAAP operating loss, and completed our restructuring,\" said Thomas M. Siebel, Chairman and Chief Executive Officer, C3 AI. \"With that foundation in place, we have completed the most important change to our business model since I founded this company. C3 Code, our Enterprise AI application builder, is the product. It is what C3 AI sells. We are not getting ready to go to market. We are in the market, customers and prospects are building with C3 Code, and it is generating revenue.\""
+  },
+  {
+   "id": "P7",
+   "kind": "text",
+   "text": "Fiscal Second Quarter 2027 Financial Highlights"
+  },
+  {
+   "id": "P8",
+   "kind": "text",
+   "text": "\u2022Total Revenue was $53.2 million."
+  },
+  {
+   "id": "P9",
+   "kind": "text",
+   "text": "\u2022Subscription Revenue was $50.7 million. Subscription revenue constituted 95% of total revenue."
+  },
+  {
+   "id": "P10",
+   "kind": "text",
+   "text": "\u2022GAAP gross profit was $14.6 million, representing a 27% gross margin. Non-GAAP gross profit was $24.0 million, representing a 45% non-GAAP gross margin."
+  },
+  {
+   "id": "P11",
+   "kind": "text",
+   "text": "\u2022GAAP net loss per share was $(0.52). Non-GAAP net loss per share was $(0.17)."
+  },
+  {
+   "id": "P12",
+   "kind": "text",
+   "text": "\u2022Net cash used in operating activities was $(24.0) million. Free Cash Flow was $(24.0) million."
+  },
+  {
+   "id": "P13",
+   "kind": "text",
+   "text": "\u2022Cash, cash equivalents, and marketable securities was $636.9 million."
+  },
+  {
+   "id": "P14",
+   "kind": "text",
+   "text": "C3 Code: Transformation Complete"
+  },
+  {
+   "id": "P15",
+   "kind": "text",
+   "text": "C3 Code, the Enterprise AI application builder, is now the Company's product. A customer describes the application it needs, and C3 Code designs, builds, tests, documents, and deploys it in hours rather than months. The C3 Agentic AI Platform and C3 AI applications, including enterprise data models, proven machine learning models, agents, security, and governance, are built into C3 Code and are no longer sold separately."
+  },
+  {
+   "id": "P16",
+   "kind": "text",
+   "text": "\u2022In market: Sales, marketing, pricing, terms of service, and the C3 AI website have been rebuilt around C3 Code. Customers can sign up today, starting at $1,000 per month through a click-through agreement with unlimited users and sites."
+  },
+  {
+   "id": "P17",
+   "kind": "text",
+   "text": "\u2022Customers building, trials underway: Enterprise and government customers are building and deploying applications, trials are underway, and C3 Code is generating revenue."
+  },
+  {
+   "id": "P18",
+   "kind": "text",
+   "text": "\u2022AI Accelerators: The Company has held AI Accelerators in Redwood City, New York, Nashville, Washington D.C., London, and Stockholm. At the first, 110 participants from 46 companies built 87 applications in a single day. Average likelihood to recommend C3 Code was 9 out of 10 across more than 100 respondents."
+  },
+  {
+   "id": "P19",
+   "kind": "text",
+   "text": "\u2022Installed base: C3 Code is being made available to all existing customers on a pricing structure expected to be revenue neutral to C3 AI and cost neutral to customers."
+  },
+  {
+   "id": "P20",
+   "kind": "text",
+   "text": "\u2022Business model: Consumption-based pricing is designed for higher volume, shorter sales cycles, faster expansion, and higher gross margins."
+  },
+  {
+   "id": "P21",
+   "kind": "text",
+   "text": "Financial Outlook:"
+  },
+  {
+   "id": "P22",
+   "kind": "text",
+   "text": "The Company's guidance includes GAAP and non-GAAP financial measures."
+  },
+  {
+   "id": "P23",
+   "kind": "text",
+   "text": "Due to the Company's transition to a new business model based on C3 Code and the resulting reduced near-term predictability of financial results, the Company is withdrawing its previously-issued guidance for full-year fiscal 2027. The Company intends to provide fourth quarter and full-year guidance when it announces its financial results for the third fiscal quarter ending January 31, 2027. The following table summarizes C3 AI's guidance for the third quarter of fiscal 2027:"
+  },
+  {
+   "id": "P24",
+   "kind": "table",
+   "text": "(in millions) | Third Quarter Fiscal 2027 Guidance\nTotal revenue | $47.0 - $57.0\nNon-GAAP loss from operations | $(32.0) - $(42.0)"
+  },
+  {
+   "id": "P25",
+   "kind": "text",
+   "text": "A reconciliation of non-GAAP guidance measures to corresponding GAAP measures is not available on a forward-looking basis without unreasonable effort due to the uncertainty regarding, and the potential variability of, expenses that may be incurred in the future. Stock-based compensation expense-related charges, including employer payroll tax-related items on employee stock transactions, are impacted by the timing of employee stock transactions, the future fair market value of our common stock, and our future hiring and retention needs, all of which are difficult to predict and subject to constant change. We have provided a reconciliation of GAAP to non-GAAP financial measures in the financial statement tables for our historical non-GAAP results included in this press release. Our fiscal year ends April 30, and numbers are rounded for presentation purposes."
+  },
+  {
+   "id": "P26",
+   "kind": "text",
+   "text": "Conference Call Details"
+  },
+  {
+   "id": "P27",
+   "kind": "table",
+   "text": "What: | C3 AI Fiscal Second Quarter Earnings Call\nWhen: | Wednesday, December 2, 2026\nTime: | 2:00 p.m. PT / 5:00 p.m. ET\nParticipant Registration: | https://register-conf.media-server.com/register/BIa6e26ca527044ba5a48701020df5a628\nWebcast: | https://edge.media-server.com/mmc/p/spxzh7dr/ (live and replay)"
+  },
+  {
+   "id": "P28",
+   "kind": "text",
+   "text": "Statement Regarding Use of Non-GAAP Financial Measures"
+  },
+  {
+   "id": "P29",
+   "kind": "text",
+   "text": "The Company reports the following non-GAAP financial measures, which have not been prepared in accordance with generally accepted accounting principles in the United States (\"GAAP\"), in addition to, and not as a substitute for, or superior to, financial measures calculated in accordance with GAAP."
+  },
+  {
+   "id": "P30",
+   "kind": "text",
+   "text": "\u2022Non-GAAP gross profit, non-GAAP gross margin, non-GAAP loss from operations, non-GAAP net loss per share and non-GAAP expenses. Our non-GAAP gross profit, non-GAAP gross margin, non-GAAP loss from operations, non-GAAP net loss per share and non-GAAP expenses excludes the effect of restructuring expenses, stock-based compensation expense-related charges and employer payroll tax expense related to employee stock-based compensation. We believe the presentation of operating results that exclude these items provides useful supplemental information to investors and facilitates the analysis of our operating results and comparison of operating results across reporting periods."
+  },
+  {
+   "id": "P31",
+   "kind": "text",
+   "text": "\u2022Free cash flow. We believe free cash flow, a non-GAAP financial measure, is useful in evaluating liquidity and provides information to management and investors about our ability to fund future operating needs and strategic initiatives. We calculate free cash flow as net cash used in operating activities less purchases of property and equipment and capitalized software development costs. This non-GAAP financial measure may be different than similarly titled measures used by other companies. Additionally, the utility of free cash flow is further limited as it does not represent the total increase or decrease in our cash balances for a given period."
+  },
+  {
+   "id": "P32",
+   "kind": "text",
+   "text": "We use these non-GAAP financial measures internally for financial and operational decision-making purposes and as a means to evaluate period-to-period comparisons. Non-GAAP financial measures are not meant to be considered in isolation or as a substitute for comparable GAAP financial measures and should be read only in conjunction with our condensed consolidated financial statements prepared in accordance with GAAP. Our presentation of non-GAAP financial measures may not be comparable to similar measures used by other companies. We encourage investors to carefully consider our results under GAAP, as well as our supplemental non-GAAP information and the reconciliation between these presentations, to more fully understand our business. Please see the tables included at the end of this release for the reconciliation of GAAP to non-GAAP financial measures."
+  },
+  {
+   "id": "P33",
+   "kind": "text",
+   "text": "Other Information"
+  },
+  {
+   "id": "P34",
+   "kind": "text",
+   "text": "Professional Services Revenue"
+  },
+  {
+   "id": "P35",
+   "kind": "text",
+   "text": "Our professional services revenue includes service fees and prioritized engineering services. Service fees include revenue from services such as consulting, training, and paid implementation services."
+  },
+  {
+   "id": "P36",
+   "kind": "text",
+   "text": "Prioritized engineering services are undertaken when a customer requests that we accelerate the design, development, and delivery of software features and functions that are planned in our future product roadmap. When we agree to this, we negotiate an agreed upon fee to accelerate the development of the software. When the software feature is delivered, it becomes integrated to our core product offering, is available to all subscribers of the underlying software product, and enhances the operation of that product going forward. Such prioritized engineering services result in production-level computer software - compiled code that enhances the functionality of our production products - which is available for our customers to use over the life of their software licenses. Per Accounting Standards Codification (ASC) 606, Prioritized engineering services revenue is recognized as professional services over the period in which the software development is completed."
+  },
+  {
+   "id": "P37",
+   "kind": "text",
+   "text": "Total professional services revenue consists of:"
+  },
+  {
+   "id": "P38",
+   "kind": "table",
+   "text": "Three Months Ended October 31, | Six Months Ended October 31,\n2026 | 2025 | 2026 | 2025\n(in thousands) | (in thousands)\nPrioritized engineering services | $ | 1,367 | $ | 3,941 | $ | 3,127 | $ | 12,604\nService fees | 1,146 | 964 | 2,592 | 2,261\nTotal professional services revenue | $ | 2,513 | $ | 4,905 | $ | 5,719 | $ | 14,865"
+  },
+  {
+   "id": "P39",
+   "kind": "text",
+   "text": "Use of Forward-Looking Statements"
+  },
+  {
+   "id": "P40",
+   "kind": "text",
+   "text": "This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. The words \"anticipate,\" \"believe,\" \"continue,\" \"estimate,\" \"expect,\" \"intend,\" \"may,\" \"on track,\" \"positioned,\" \"will\" and similar expressions are intended to identify forward-looking statements, although not all forward-looking statements contain these words. Forward-looking statements in this press release include, but are not limited to, statements regarding our new C3 Code product and pricing strategy, including our increased focus on consumption-based pricing and the expected impact of these changes, our market opportunities and leadership position, our financial outlook for the third quarter of fiscal 2027, our ability to successfully implement a turnaround in our business, our ability to grow revenue, generate cash, attain Non-GAAP profitability, maintain technology leadership, and increase customer satisfaction, our sales and customer opportunity pipeline, the expected benefits of our offerings, and our business strategies, plans, and objectives for future operations. We have based these forward-looking statements largely on our current expectations and projections about future events and trends that we believe may affect our financial condition, results of operations, business strategy, short-term and long-term business operations and objectives, and financial needs. These forward-looking statements are subject to a number of risks and uncertainties, including our new product and pricing strategy for C3 Code and our increased focus on consumption-based pricing, which may impact the sales cycle, predictability and variability of our revenue and cash flows, including bookings and remaining performance obligations (RPO), the anticipated adoption by customers, the withdrawal of our guidance for the full 2027 fiscal year and the potential effect of that withdrawal on the market price of our common stock and on customer and investor perceptions, our history of losses and ability to achieve and maintain profitability in the future, our historic dependence on a limited number of existing customers that account for a substantial portion of our revenue, our ability to attract new customers and retain existing customers, the ability of our restructured global sales and services organization to achieve desired productivity levels in a reasonable period of time, the impact of return of Tom Siebel as our Chief Executive Officer, and our ability to retain key members of our senior management, market awareness and acceptance of enterprise AI solutions in general and our products in particular, the length and unpredictability of our sales cycles and the time and expense required for our sales efforts. Some of these risks are described in greater detail in our filings with the Securities and Exchange Commission, including our Annual Report on Form 10-K for the fiscal year ended April 30, 2026, and other filings and reports we make with the Securities and Exchange Commission from time to time, including our Quarterly Report on Form 10-Q for the fiscal quarter ended July 31, 2026 and our Quarterly Report on Form 10-Q that will be filed for the fiscal quarter ended October 31, 2026, although new and unanticipated risks may arise. The future events and trends discussed in this press release may not occur and actual results could differ materially and adversely from those anticipated or implied in the forward-looking statements. Although we believe that the expectations reflected in the forward-looking statements are reasonable, we cannot guarantee future results, levels of activity, performance, achievements, or events and circumstances reflected in the forward-looking statements will occur. Except to the extent required by law, we do not undertake to update any of these forward-looking statements after the date of this press release to conform these statements to actual results or revised expectations."
+  },
+  {
+   "id": "P41",
+   "kind": "text",
+   "text": "About C3 AI"
+  },
+  {
+   "id": "P42",
+   "kind": "text",
+   "text": "C3 AI (NYSE:AI) makes C3 Code, the Enterprise AI application builder. Describe the application you need, and C3 Code designs, builds, tests, and deploys it, with security, access controls, and governance built in, so every application and agent stays under the customer's control. C3 Code brings together 16 years and billions of dollars of C3 AI engineering, pre-built ML and optimization models proven in production at Fortune 500 organizations."
+  },
+  {
+   "id": "P43",
+   "kind": "text",
+   "text": "C3 AI Public Relations"
+  },
+  {
+   "id": "P44",
+   "kind": "text",
+   "text": "Axicom"
+  },
+  {
+   "id": "P45",
+   "kind": "text",
+   "text": "Mindy Nelson 830-214-4823 pr@c3.ai"
+  },
+  {
+   "id": "P46",
+   "kind": "text",
+   "text": "Investor Relations ir@c3.ai"
+  },
+  {
+   "id": "P47",
+   "kind": "text",
+   "text": "C3.AI, INC."
+  },
+  {
+   "id": "P48",
+   "kind": "text",
+   "text": "CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (In thousands, except per share data)"
+  },
+  {
+   "id": "P49",
+   "kind": "text",
+   "text": "(Unaudited)"
+  },
+  {
+   "id": "P50",
+   "kind": "table",
+   "text": "Three Months Ended October 31, | Six Months Ended October 31,\n2026 | 2025 | 2026 | 2025\nRevenue\nSubscription | $ | 50,732 | $ | 70,242 | $ | 99,901 | $ | 130,543\nProfessional services | 2,513 | 4,905 | 5,719 | 14,865\nTotal revenue | 53,245 | 75,147 | 105,620 | 145,408\nCost of revenue\nSubscription | 37,710 | 42,945 | 72,430 | 84,426\nProfessional services | 945 | 1,822 | 1,931 | 4,158\nTotal cost of revenue | 38,655 | 44,767 | 74,361 | 88,584\nGross profit | 14,590 | 30,380 | 31,259 | 56,824\nOperating expenses\nSales and marketing | 32,539 | 58,337 | 74,150 | 120,850\nResearch and development | 45,683 | 58,352 | 92,232 | 123,003\nGeneral and administrative | 25,898 | 25,804 | 51,977 | 49,903\nRestructuring | 281 | - | 979 | -\nTotal operating expenses | 104,401 | 142,493 | 219,338 | 293,756\nLoss from operations | (89,811) | (112,113) | (188,079) | (236,932)\nInterest income | 6,424 | 7,539 | 12,381 | 15,757\nOther (expense) income, net | (624) | 143 | (962) | 275\nLoss before provision for income taxes | (84,011) | (104,431) | (176,660) | (220,900)\nProvision for income taxes | 100 | 237 | 263 | 537\nNet loss | $ | (84,111) | $ | (104,668) | $ | (176,923) | $ | (221,437)\nNet loss per share attributable to Class A and Class B common stockholders, basic and diluted | $ | (0.52) | $ | (0.75) | $ | (1.12) | $ | (1.62)\nWeighted-average shares used in computing net loss per share attributable to Class A and Class B common stockholders, basic and diluted | 161,426 | 138,670 | 158,149 | 137,022"
+  },
+  {
+   "id": "P51",
+   "kind": "text",
+   "text": "C3.AI, INC."
+  },
+  {
+   "id": "P52",
+   "kind": "text",
+   "text": "CONDENSED CONSOLIDATED BALANCE SHEETS (In thousands, except for share and per share data)"
+  },
+  {
+   "id": "P53",
+   "kind": "text",
+   "text": "(Unaudited)"
+  },
+  {
+   "id": "P54",
+   "kind": "table",
+   "text": "October 31, 2026 | April 30, 2026\nAssets\nCurrent assets\nCash and cash equivalents | $ | 115,132 | $ | 66,197\nMarketable securities | 521,738 | 509,252\nAccounts receivable, net of allowance of $1,282 and $1,065 as of October 31, 2026 and April 30, 2026, respectively | 86,937 | 100,548\nPrepaid expenses and other current assets | 16,412 | 31,965\nTotal current assets | 740,219 | 707,962\nProperty and equipment, net | 60,339 | 66,904\nGoodwill | 625 | 625\nOther assets, non-current | 37,667 | 40,782\nTotal assets | $ | 838,850 | $ | 816,273\nLiabilities and stockholders' equity\nCurrent liabilities\nAccounts payable | $ | 13,085 | $ | 5,509\nAccrued compensation and employee benefits | 57,970 | 48,560\nDeferred revenue, current | 35,657 | 34,861\nAccrued and other current liabilities | 21,010 | 17,641\nTotal current liabilities | 127,722 | 106,571\nDeferred revenue, non-current | 827 | 1,560\nOther long-term liabilities | 50,424 | 54,391\nTotal liabilities | 178,973 | 162,522\nCommitments and contingencies\nStockholders' equity\nClass A common stock | 159 | 145\nClass B common stock | 3 | 3\nAdditional paid-in capital | 2,686,817 | 2,502,657\nAccumulated other comprehensive loss | (1,175) | (50)\nAccumulated deficit | (2,025,927) | (1,849,004)\nTotal stockholders' equity | 659,877 | 653,751\nTotal liabilities and stockholders' equity | $ | 838,850 | $ | 816,273"
+  },
+  {
+   "id": "P55",
+   "kind": "text",
+   "text": "C3.AI, INC."
+  },
+  {
+   "id": "P56",
+   "kind": "text",
+   "text": "CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (In thousands)"
+  },
+  {
+   "id": "P57",
+   "kind": "text",
+   "text": "(Unaudited)"
+  },
+  {
+   "id": "P58",
+   "kind": "table",
+   "text": "Six Months Ended October 31,\n2026 | 2025\nCash flows from operating activities:\nNet loss | $ | (176,923) | $ | (221,437)\nAdjustments to reconcile net loss to net cash used in operating activities\nDepreciation and amortization | 6,699 | 6,815\nNon-cash operating lease cost | 326 | 155\nStock-based compensation expense | 115,059 | 133,628\nAccretion of discounts on marketable securities | (3,024) | (5,300)\nOther | 217 | 277\nChanges in operating assets and liabilities\nAccounts receivable | 13,394 | 1,142\nPrepaid expenses, other current assets and other assets | 16,120 | (3,412)\nAccounts payable | 7,427 | 20,987\nAccrued compensation and employee benefits | (795) | 1,070\nOperating lease liabilities | (2,657) | 1,074\nOther liabilities | 2,208 | (13,150)\nDeferred revenue | 63 | (1,880)\nNet cash used in operating activities | (21,886) | (80,031)\nCash flows from investing activities:\nPurchases of property and equipment | (8) | (1,146)\nPurchases of marketable securities | (259,029) | (331,188)\nMaturities and sales of marketable securities | 248,441 | 343,251\nNet cash (used in) provided by investing activities | (10,596) | 10,917\nCash flows from financing activities:\nProceeds from issuance of Class A common stock under employee stock purchase plan | 959 | 4,978\nProceeds from exercise of Class A common stock options | 78,362 | 2,983\nNet cash provided by financing activities | 79,321 | 7,961\nNet increase (decrease) in cash, cash equivalents and restricted cash | 46,839 | (61,153)\nCash, cash equivalents and restricted cash at beginning of period | 78,763 | 176,924\nCash, cash equivalents and restricted cash at end of period | $ | 125,602 | $ | 115,771\nCash and cash equivalents | $ | 115,132 | $ | 103,205\nRestricted cash included in other assets, non-current | 10,470 | 12,566\nTotal cash, cash equivalents and restricted cash | $ | 125,602 | $ | 115,771\nSupplemental disclosure of cash flow information-cash paid for income taxes | $ | 655 | $ | 649\nSupplemental disclosures of non-cash investing and financing activities:\nPurchases of property and equipment included in accounts payable and accrued liabilities | $ | 152 | $ | 227\nRight-of-use assets obtained in exchange for lease obligations (including remeasurement of right-of-use assets and lease liabilities due to changes in the timing of receipt of lease incentives) | $ | - | $ | (166)\nVesting of early exercised stock options | $ | - | $ | 7"
+  },
+  {
+   "id": "P59",
+   "kind": "text",
+   "text": "C3.AI, INC."
+  },
+  {
+   "id": "P60",
+   "kind": "text",
+   "text": "RECONCILIATION OF GAAP TO NON-GAAP FINANCIAL MEASURES (In thousands, except percentages)"
+  },
+  {
+   "id": "P61",
+   "kind": "text",
+   "text": "(Unaudited)"
+  },
+  {
+   "id": "P62",
+   "kind": "table",
+   "text": "Three Months Ended October 31, | Six Months Ended October 31,\n2026 | 2025 | 2026 | 2025\nReconciliation of GAAP gross profit to non-GAAP gross profit:\nGross profit on a GAAP basis | $ | 14,590 | $ | 30,380 | $ | 31,259 | $ | 56,824\nStock-based compensation expense (1) | 9,103 | 10,399 | 17,891 | 19,689\nEmployer payroll tax expense related to employee stock-based compensation (2) | 259 | 168 | 894 | 754\nGross profit on a non-GAAP basis | $ | 23,952 | $ | 40,947 | $ | 50,044 | $ | 77,267\nGross margin on a GAAP basis | 27% | 40% | 30% | 39%\nGross margin on a non-GAAP basis | 45% | 54% | 47% | 53%\nReconciliation of GAAP loss from operations to non-GAAP loss from operations:\nLoss from operations on a GAAP basis | $ | (89,811) | $ | (112,113) | $ | (188,079) | $ | (236,932)\nStock-based compensation expense (1) | 55,826 | 68,853 | 115,059 | 133,628\nEmployer payroll tax expense related to employee stock-based compensation (2) | 997 | 1,036 | 3,175 | 3,256\nRestructuring (3) | 281 | - | 979 | -\nLoss from operations on a non-GAAP basis | $ | (32,707) | $ | (42,224) | $ | (68,866) | $ | (100,048)\nReconciliation of GAAP net loss per share to non-GAAP net loss per share:\nNet loss on a GAAP basis | $ | (84,111) | $ | (104,668) | $ | (176,923) | $ | (221,437)\nStock-based compensation expense (1) | 55,826 | 68,853 | 115,059 | 133,628\nEmployer payroll tax expense related to employee stock-based compensation (2) | 997 | 1,036 | 3,175 | 3,256\nRestructuring (3) | 281 | - | 979 | -\nNet loss on a non-GAAP basis | $ | (27,007) | $ | (34,779) | $ | (57,710) | $ | (84,553)\nGAAP net loss per share attributable to Class A and Class B common shareholders, basic and diluted | $ | (0.52) | $ | (0.75) | $ | (1.12) | $ | (1.62)\nNon-GAAP net loss per share attributable to Class A and Class B common shareholders, basic and diluted | $ | (0.17) | $ | (0.25) | $ | (0.36) | $ | (0.62)\nWeighted-average shares used in computing net loss per share attributable to Class A and Class B common stockholders, basic and diluted | 161,426 | 138,670 | 158,149 | 137,022"
+  },
+  {
+   "id": "P63",
+   "kind": "table",
+   "text": "Three Months Ended October 31, | Six Months Ended October 31,\n2026 | 2025 | 2026 | 2025\nReconciliation of GAAP expenses to non-GAAP expenses:\nTotal cost of revenue | $ | 38,655 | $ | 44,767 | $ | 74,361 | $ | 88,584\nTotal operating expenses | 104,401 | 142,493 | 219,338 | 293,756\nGAAP expenses | 143,056 | 187,260 | 293,699 | 382,340\nStock-based compensation expense (1) | 55,826 | 68,853 | 115,059 | 133,628\nEmployer payroll tax expense related to employee stock-based compensation (2) | 997 | 1,036 | 3,175 | 3,256\nRestructuring (3) | 281 | - | 979 | -\nNon-GAAP expenses | $ | 85,952 | $ | 117,371 | $ | 174,486 | $ | 245,456"
+  },
+  {
+   "id": "P64",
+   "kind": "text",
+   "text": "(1)Stock-based compensation expense for gross profits and gross margin includes costs of subscription and cost of professional services as follows. Stock-based compensation expense for loss from operations includes total stock-based compensation expense as follows:"
+  },
+  {
+   "id": "P65",
+   "kind": "table",
+   "text": "Three Months Ended October 31, | Six Months Ended October 31,\n2026 | 2025 | 2026 | 2025\nCost of subscription | $ | 8,880 | $ | 9,960 | $ | 17,404 | $ | 18,582\nCost of professional services | 223 | 439 | 487 | 1,107\nSales and marketing | 12,863 | 25,687 | 30,455 | 49,868\nResearch and development | 20,299 | 20,084 | 40,336 | 39,407\nGeneral and administrative | 13,561 | 12,683 | 26,377 | 24,664\nTotal stock-based compensation expense | $ | 55,826 | $ | 68,853 | $ | 115,059 | $ | 133,628"
+  },
+  {
+   "id": "P66",
+   "kind": "text",
+   "text": "(2) Employer payroll tax expense related to employee stock-based compensation for gross profits and gross margin includes costs of subscription and cost of professional services as follows. Employer payroll tax expense related to employee stock-based compensation for loss from operations includes total employer payroll tax expense related to employee stock-based compensation as follows:"
+  },
+  {
+   "id": "P67",
+   "kind": "table",
+   "text": "Three Months Ended October 31, | Six Months Ended October 31,\n2026 | 2025 | 2026 | 2025\nCost of subscription | $ | 253 | $ | 164 | $ | 868 | $ | 714\nCost of professional services | 6 | 4 | 26 | 40\nSales and marketing | 252 | 467 | 825 | 1,141\nResearch and development | 306 | 208 | 1,006 | 1,001\nGeneral and administrative | 180 | 193 | 450 | 360\nTotal employer payroll tax expense | $ | 997 | $ | 1,036 | $ | 3,175 | $ | 3,256"
+  },
+  {
+   "id": "P68",
+   "kind": "text",
+   "text": "(3) Non-GAAP Loss from Operations excludes pre-tax restructuring charges of approximately $0.3 million and $1.0 million during the three and six months ended October 31, 2026, respectively. These charges consist of vendor consolidation costs."
+  },
+  {
+   "id": "P69",
+   "kind": "text",
+   "text": "Reconciliation of free cash flow to the GAAP measure of net cash used in operating activities:"
+  },
+  {
+   "id": "P70",
+   "kind": "text",
+   "text": "The following table below provides a reconciliation of free cash flow to the GAAP measure of net cash used in operating activities for the periods presented:"
+  },
+  {
+   "id": "P71",
+   "kind": "table",
+   "text": "Three Months Ended October 31, | Six Months Ended October 31,\n2026 | 2025 | 2026 | 2025\nNet cash used in operating activities | $ | (23,958) | $ | (46,496) | $ | (21,886) | $ | (80,031)\nLess:\nPurchases of property and equipment | - | (386) | (8) | (1,146)\nFree cash flow | $ | (23,958) | $ | (46,882) | $ | (21,894) | $ | (81,177)\nNet cash (used in) provided by investing activities | $ | (5,950) | $ | 62,088 | $ | (10,596) | $ | 10,917\nNet cash provided by financing activities | $ | 6,509 | $ | 6,672 | $ | 79,321 | $ | 7,961"
+  }
+ ]
+}
