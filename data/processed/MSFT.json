@@ -11189,15 +11189,7 @@
    "fiscal_quarter": 1,
    "fiscal_label": "FY2021 Q1",
    "calendar_label": "CY2020 Q3",
-   "sources": {
-    "filing_form": "10-Q",
-    "filing_accn": "0001564590-20-047996",
-    "filing_date": "2020-10-27",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/789019/000156459020047996/msft-10q_20200930.htm",
-    "earnings_8k_accn": "0001193125-20-278410",
-    "earnings_8k_date": "2020-10-27",
-    "earnings_8k_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312520278410/0001193125-20-278410-index.htm"
-   },
+   "sources": {},
    "metrics": {
     "revenue": {
      "value": 37154000000.0,
